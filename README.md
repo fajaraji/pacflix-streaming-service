@@ -2,6 +2,12 @@
 
 This is a small, beginner-friendly Python script that simulates a video-streaming service with three subscription tiers and a few simple business rules. It uses `tabulate` to print plan benefits in a table.
 
+## Explore the implementation
+
+Run the examples to compare the price for a returning subscriber and a new subscriber with a referral code.
+
+- [Plans, discount rules, and example customers](main.py)
+
 ## Plans
 - **Basic Plan** – SD, 1 device, 3rd-party movies — **Rp 120.000**
 - **Standard Plan** – HD, 2 devices, Sports (F1/Football/Basketball) — **Rp 160.000**
@@ -19,6 +25,11 @@ This is a small, beginner-friendly Python script that simulates a video-streamin
 ## Data shape
 `data = { username: [current_plan, duration_in_months, referral_code], ... }`
 
-## Requirements
+## Run the examples
+
 ```bash
-pip install tabulate
+python -m pip install tabulate
+python main.py
+```
+
+The script prints worked examples using its in-memory records. Edit the sample calls in `main.py` to try other inputs.
